@@ -1,0 +1,9 @@
+<div class="wrapper">
+    <progress class="progress" [value]="total$ | async" [max]="goal$ | async"></progress>
+    <div class="label">
+        Progress Toward Donation Goal: 
+        <p style="color: #0F0; display: inline-block;">{{total$ | async | currency:'USD':'symbol':'1.0-2'}}</p> / 
+        <p style="color: #0F0; display: inline-block;">{{goal$ | async | currency:'USD':'symbol':'1.0-2'}}</p> : 
+        <p style="color: #00F; display: inline-block;">{{percent}}%</p>
+    </div>
+</div>

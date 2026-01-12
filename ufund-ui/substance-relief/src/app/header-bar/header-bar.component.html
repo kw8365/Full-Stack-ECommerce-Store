@@ -1,0 +1,22 @@
+<body>
+  <header>
+    <h1>{{ title }}</h1>
+    <div class="user-container" *ngIf="loginService.isLoggedIn()">
+      <div class="user-profile" (click)="toggleDropdown()" (clickOutside)="showDropdown=false;">
+        <span class="dropdown-arrow"> ▼ </span>
+        <span class="username">{{ loginService.getUsername() }}</span>
+        <img
+          src="../../assets/pfp.jpg"
+          alt="Profile Picture"
+          id="pfp"
+          class="profile-pic"
+        />
+      </div>
+
+      <div class="dropdown-menu" *ngIf="showDropdown">
+        <div class="dropdown-item" (click)="onLogout()">Logout</div>
+      </div>
+    </div>
+  </header>
+  <app-progress-bar></app-progress-bar>
+</body>

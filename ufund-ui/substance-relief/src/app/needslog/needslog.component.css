@@ -1,0 +1,33 @@
+.error-message {
+  color: red;
+  font-weight: bold;
+  padding: 10px;
+  border: 1px solid red;
+  margin-bottom: 20px;
+  background-color: #f8d7da;
+  border-radius: 4px;
+}
+
+.needs-log-container {
+  position: relative;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  width: 80%;
+  left: 10%;
+  top: 100%;
+}
+
+.log-list {
+  list-style-type: none;
+  max-height: 30vh;
+  overflow-y: auto;
+}
+
+.log-item {
+  padding: 10px;
+  background-color: #f4f4f4;
+  margin: 5px 0;
+  border-radius: 4px;
+}

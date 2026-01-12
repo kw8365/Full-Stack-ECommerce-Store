@@ -1,0 +1,164 @@
+.need:hover {
+    color: #2c3a41;
+    background-color: #e6e6e6;
+    left: .5em;
+}
+
+.need li {
+    position: relative;
+    cursor: pointer;
+}
+
+.add-button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+    right: 1em;
+    top: 50%;
+    transform: translateY(-50%);
+    font-weight: bold;
+}
+
+.add-button:hover {
+    background-color: #45a049;
+}
+
+.add-button:active {
+    background-color: #1c431d;
+}
+
+.item {
+    /*background-color: #fff;*/
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    width: 95%;
+}
+
+.item:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+
+.item:nth-child(even) {
+    background-color: #f0f0f0;
+}
+
+.item h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.item p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.item .price {
+    font-weight: bold;
+    color: #2ecc71;
+}
+
+.item .description {
+    font-size: 12px;
+    color: #888;
+}
+
+.item .actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.item input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.item button {
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.need button {
+    background-color: #3498db;
+}
+
+.need button:hover {
+    background-color: #2980b9;
+}
+
+.basket-item .quantity {
+    font-size: 12px;
+    color: #059;
+}
+
+.basket-item button {
+    background-color: #e74c3c;
+}
+
+.basket-item button:hover {
+    background-color: #c0392b;
+}
+
+#basket-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-top: 2px solid #eee;
+    margin-top: 10px;
+}
+
+#total-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+#checkout-button {
+    background-color: #2ecc71;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#checkout-button:hover {
+    background-color: #219653;
+}
+
+/* Applies to all board components */
+.board {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 15px;
+    overflow: hidden; /* Contains children */
+  }
+  
+  .board-content {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto; /* Scroll only when needed */
+  }

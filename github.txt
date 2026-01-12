@@ -1,0 +1,25 @@
+commit 221f5b0812daf1ac1a0aae178585857ebe32f3a2
+Merge: 3ef678a 2157945
+Author: Art2ro <arturotejada2@gmail.com>
+Date:   Wed Feb 12 19:42:44 2025 -0500
+
+    Merge branch 'main' of https://github.com/RIT-SWEN-261-03/team-project-2241-swen-261-03-h-substancerelief
+    Merged named from main
+
+commit 3ef678a1a9add77480b6b1e55b86c85b594ed338
+Author: Art2ro <arturotejada2@gmail.com>
+Date:   Wed Feb 12 19:42:28 2025 -0500
+
+    Added name
+
+commit 21579458a30591ac6a2c70d25f852543fedbf015
+Author: lucasoyen <lucasoyen920@gmail.com>
+Date:   Wed Feb 12 19:38:18 2025 -0500
+
+    committed name
+
+commit 14858ac60d04854bd70ca3632879a9d2459019eb
+Author: github-classroom[bot] <66690702+github-classroom[bot]@users.noreply.github.com>
+Date:   Tue Feb 11 02:14:24 2025 +0000
+
+    Initial commit

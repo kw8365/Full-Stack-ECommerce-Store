@@ -1,0 +1,95 @@
+<div class="boards-container">
+  <app-cupboard></app-cupboard>
+<div class="crud-container boards">
+  <!-- Tab Selectors -->
+  <div class="crud-tabs">
+    <input type="radio" id="create-tab" name="crud-tabs" checked>
+    <label for="create-tab" class="crud-tab-label">Create Need</label>
+    
+    <input type="radio" id="remove-tab" name="crud-tabs">
+    <label for="remove-tab" class="crud-tab-label">Remove Need</label>
+    
+    <input type="radio" id="edit-tab" name="crud-tabs">
+    <label for="edit-tab" class="crud-tab-label">Edit Need</label>
+    
+    <!-- Create Need Section -->
+    <div class="crud-function create-content">
+      <h2>Create Need</h2>
+      <div>
+        <label for="name">Name:</label>
+        <input type="text" id="name" [(ngModel)]="name" name="name" required />
+      </div>
+      <div>
+        <label for="cost">Cost:</label>
+        <input type="number" id="cost" [(ngModel)]="cost" name="cost" required />
+      </div>
+      <div>
+        <label for="description">Description:</label>
+        <input
+          type="text"
+          id="description"
+          [(ngModel)]="description"
+          name="description"
+          required
+        />
+      </div>
+      <button (click)="createNeed()">Add Need</button>
+    </div>
+    
+    <!-- Remove Need Section -->
+    <div class="crud-function remove-content">
+      <h2>Remove Need</h2>
+      <div>
+        <label for="removeId">Need ID to remove:</label>
+        <input
+          type="number"
+          id="removeId"
+          [(ngModel)]="idRemove"
+          name="removeId"
+          required
+        />
+      </div>
+      <button (click)="removeNeed()">Remove Need</button>
+    </div>
+    
+    <!-- Edit Need Section -->
+    <div class="crud-function edit-content">
+      <h2>Edit Need</h2>
+      <div>
+        <label for="editId">ID of Need to Edit:</label>
+        <input
+          type="number"
+          id="editId"
+          [(ngModel)]="editId"
+          name="editId"
+          required
+        />
+      </div>
+      <div>
+        <label for="editName">New Name:</label>
+        <input type="text" id="editName" [(ngModel)]="editName" name="editName" />
+      </div>
+      <div>
+        <label for="editCost">New Cost:</label>
+        <input
+          type="number"
+          id="editCost"
+          [(ngModel)]="editCost"
+          name="editCost"
+        />
+      </div>
+      <div>
+        <label for="editDescription">New Description:</label>
+        <input
+          type="text"
+          id="editDescription"
+          [(ngModel)]="editDescription"
+          name="editDescription"
+        />
+      </div>
+      <button (click)="editNeed()">Edit Need</button>
+    </div>
+  </div>
+</div>
+</div>
+

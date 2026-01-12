@@ -1,0 +1,16 @@
+.boards-container {
+  display: flex;
+  width: 100%;
+  height: calc(100vh - [header-height]); /* Adjust header height */
+  padding: 0 2.5%;
+  gap: 2.5%;
+  box-sizing: border-box;
+}
+
+/* Target the component hosts directly */
+:host ::ng-deep app-cupboard, 
+:host ::ng-deep app-basket {
+  flex: 1;
+  min-width: 0; /* CRUCIAL for flex items to shrink */
+  display: flex;
+}

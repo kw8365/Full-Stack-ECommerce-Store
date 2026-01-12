@@ -1,0 +1,16 @@
+<div class="needs-log-container">
+  <h2>Needs Log</h2>
+  
+  <!-- Error handling message -->
+  <div *ngIf="errorMessage" class="error-message">
+    <p>{{ errorMessage }}</p>
+  </div>
+  
+  <!-- Logs or no logs message -->
+  <div *ngIf="logs.length === 0 && !errorMessage">No logs yet.</div>
+  
+  <ul #scrollContainer *ngIf="logs.length > 0" class="log-list">
+    <li *ngFor="let log of logs" class="log-item">{{ log }}</li>
+  </ul>
+</div>
+

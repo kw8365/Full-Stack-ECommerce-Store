@@ -1,0 +1,41 @@
+<div id="needs-board" class="board">
+  <h2>Needs</h2>
+
+  <!-- Search Bar -->
+  <div class="search-bar">
+    <input
+      type="text"
+      [(ngModel)]="searchTerm"
+      placeholder="Search needs..."
+      (input)="filterNeeds()"
+    />
+  </div>
+
+  <!-- Needs Container -->
+  <div
+    id="needs-container"
+    class="container"
+    *ngIf="filteredNeeds.length > 0; else noNeeds"
+  >
+    <div *ngFor="let need of filteredNeeds" class="need-item">
+      <div class="need item">
+        <h3>{{ need.name }}</h3>
+        <p class="price">${{ need.cost }}</p>
+        <p class="description">{{ need.description }}</p>
+        
+        <!-- Modified actions section -->
+        <div *ngIf="!isAdmin; else showId" class="actions">
+          <button type="button" (click)="addToBasket(need.id, 1)">Add</button>
+        </div>
+        <ng-template #showId>
+          <div class="admin-id-display">ID: {{need.id}}</div>
+        </ng-template>
+      </div>
+    </div>
+  </div>
+
+  <!-- No Needs Template -->
+  <ng-template #noNeeds>
+    <p>No needs available at the moment.</p>
+  </ng-template>
+</div>

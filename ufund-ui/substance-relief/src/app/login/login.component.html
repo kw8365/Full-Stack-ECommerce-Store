@@ -1,0 +1,32 @@
+<h2 style="text-align: center">Login</h2>
+<form class="loginform" (ngSubmit)="onSubmit()" *ngIf="!isLoading">
+  <input
+    placeholder="Username"
+    type="text"
+    id="username"
+    [(ngModel)]="username"
+    name="username"
+    required
+  />
+  <input
+    placeholder="Password"
+    type="password"
+    id="password"
+    [(ngModel)]="password"
+    name="password"
+    required
+  />
+  <div class="center">
+    <button type="submit">Login</button>
+    <br />
+    <button type="button" (click)="newUser()">Create New Account</button>
+  </div>
+</form>
+
+<div *ngIf="isLoading">
+  <p>Logging in...</p>
+</div>
+
+<div *ngIf="errorMessage" class="error-message">
+  <p>{{ errorMessage }}</p>
+</div>

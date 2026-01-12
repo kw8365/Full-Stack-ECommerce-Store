@@ -1,0 +1,27 @@
+<div id="needs-board" class="board">
+  <h2>Basket - ${{totalPrice}}</h2>
+  <div
+    id="basket-container"
+    class="container"
+    *ngIf="basket.size > 0; else noNeeds"
+  >
+    <div *ngFor="let item of basket | keyvalue" class="need-item">
+      <div class="need item">
+        <h3>{{item.key.name}}</h3>
+        <p class="price">${{item.key.cost}}</p>
+        <p class="description">{{item.key.description}}</p>
+        <p class="quanity">{{item.value}}</p>
+        <div class="actions">
+          <button (click)="removeFromBasket(item.key.id)">Remove</button><!--Removes All-->
+          <button (click)="removeFromBasket(item.key.id,1)">-</button> <!--Removes one from the quantity-->
+          <button (click)="removeFromBasket(item.key.id,-1)">+</button><!--Adds one to the quantity-->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <ng-template #noNeeds>
+    <p>No needs available at the moment.</p>
+  </ng-template>
+  <button (click)="checkout()">Checkout</button>
+</div>
